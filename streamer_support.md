@@ -153,13 +153,13 @@ You are never required to request a payout. Though, the money is still yours, yo
 
 ## Taxes for U.S. Streamers
 
-Streamers based in the United States are required, by law, to file taxes on income earned from streaming. For this reason, we require all streamers in the U.S. to fill in an IRS form W-9. Streamers may use their personal Social Security Number (SSN), or Business TaxID if you file as a company (e.g. LLC, S-Corp, etc…).
+Streamers based in the United States (and Puerto Rico) are required, to file taxes on income earned from streaming. For this reason, we require all streamers in the U.S. and P.R. to fill in an IRS form W-9. Streamers may use their personal Social Security Number (SSN), Business Tax ID (TIN) if you file as a company (e.g. LLC, S-Corp, etc…), or Individual Tax ID (ITIN).
 
 Streamers outside of the United States are not required to fill out any tax or business related documents, but you may need to look up laws in your country regarding earning funds from a U.S. based company.
 
 ### Tax Documents 1099-NEC
 
-As of this writing, the minimum threshold to receive a 1099 is $600 for the entire tax year. If you made this amount, or more, during the previous year, a tax document will be created for you and sent during January of the current year.
+As of this writing, the minimum threshold to receive a 1099 is $2000 for the entire tax year. If you made this amount, or more, during the previous year, a tax document will be created for you and sent during January of the following year.
 
 ## Uploaded Media Content
 
