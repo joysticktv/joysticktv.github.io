@@ -5,6 +5,25 @@ keywords:
 title: CHANGELOG
 ---
 
+# 2026-12-03
+
+## Clip Studio
+
+* NEW: Clip Studio, a page for clipping any part of your streams from the last 24 hours, even after the stream ends. It picks out your best moments, like big tips and goals, so you can find them fast. For streamers who have unlocked clipping. See [Clip Studio](/streamer_support#clip-studio).
+
+## Clips
+
+* UPDATE: Clipping is now an achievement streamers unlock, instead of being turned on for selected streamers. See [Clips](/streamer_support#clips).
+
+## Media Page
+
+* NEW: Clips tab in your media library, with a filter for clips made by you or your moderators
+* NEW: Download a clip once it has finished processing
+
+## Stream Settings
+
+* NEW: Clip Watermark lets you choose how the watermark on your clips looks
+
 # 2026-11-11
 
 ## Profile Page
