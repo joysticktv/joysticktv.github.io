@@ -12,6 +12,7 @@ subsections:
   - moderating-streams
   - media-library
   - clips
+  - clip-studio
   - tip-goals
 ---
 
@@ -338,7 +339,9 @@ VODs (videos on demand) are videos of your previously recorded streams. These vi
 
 Did something great just happen on stream? Clips let you save that moment while you're still live. Pick the part you want from the last 30 minutes, give it a title, and it lands in your [Media Library](https://joystick.tv/media) as a video you can share.
 
-> Clipping is being rolled out to selected streamers. If it's turned on for your account, you'll see a Clip button while you're live.
+Missed it, or want something from earlier in the stream? Use [Clip Studio](#clip-studio) to clip anything from your streams in the last 24 hours, even after you've ended the stream.
+
+> Clipping is an achievement you unlock, like being [featured](/faq#how-do-i-get-featured-as-a-streamer). Play the game: stream often, build your following, link your socials, and share videos with your fans. We check every week. Once you've unlocked clipping, you'll see a Clip button while you're live, and Clip Studio in your menu.
 
 ### Making a clip
 
@@ -380,11 +383,29 @@ Give your clip a title of up to 80 characters. The title names the clip in your 
 
 ### After you save
 
-Your clip shows up in your [Media Library](https://joystick.tv/media) right away, named after its title. For example, "Love this intro!" becomes `love-this-intro.mp4`. It's tagged `clip`, plus `JSTV` if you allowed marketing, so you can find all of your clips with the tag filter.
+Your clip shows up in your [Media Library](https://joystick.tv/media) right away, named after its title. For example, "Love this intro!" becomes `love-this-intro.mp4`. It's tagged `clip`, plus `JSTV` if you allowed marketing, so you can find your clips with the tag filter too.
 
 While it's being processed and reviewed, the clip shows as **In review**. Just like any other video you upload, clips are reviewed by Joystick staff before you can use them, and they follow the same rules as the rest of your media. Once approved, you can use your clip like any other video in your library: post it, or send it in a DM.
 
 {% include lazy_image.html src="/assets/png/clips-media-library.png" srcset="/assets/webp/clips-media-library.webp" caption="An approved clip in your media library" alt="A media library card for love-this-intro.mp4, 2 minutes 7 seconds long, marked SFW with 2 tags" loading="lazy" %}
+
+### Your clips in the media library
+
+Your [Media Library](https://joystick.tv/media) has a **Clips** tab next to Images and Videos. It shows only your clips, and you can filter it to the clips you made or the ones your moderators made.
+
+{% include lazy_image.html src="/assets/png/clips-media-library-tab.png" srcset="/assets/webp/clips-media-library-tab.webp" caption="The Clips tab in your media library" alt="The media library on the Clips tab, with the filter open showing All Clippers, Clipped by Me, Clipped by Moderators and Clipped by Joystick" loading="lazy" %}
+
+**Downloading a clip** Once a clip has finished processing, open its menu and click **Download** to save the video to your device. You can share it anywhere you like, including your own socials.
+
+{% include lazy_image.html src="/assets/png/clips-download.png" srcset="/assets/webp/clips-download.webp" caption="Download a clip from its menu" alt="A clip's menu in the media library with the Download option" loading="lazy" %}
+
+### Clip watermark
+
+Every clip carries a small watermark with your Joystick link, so anyone who sees it can find you. You can pick how it looks in [Stream Settings](https://joystick.tv/stream-settings#clip-watermark) under **Clip Watermark**. Choose a style, check the preview, and click **Save**. Breakout is the default.
+
+Your watermark is added when a clip is processed, so a new style applies to clips you save after the change.
+
+{% include lazy_image.html src="/assets/png/clips-watermark-settings.png" srcset="/assets/webp/clips-watermark-settings.webp" caption="Choosing your clip watermark" alt="The Clip Watermark settings with six styles and a preview" loading="lazy" %}
 
 ### Moderators can clip too
 
@@ -398,13 +419,105 @@ Viewers can't clip your stream. If someone else types `!clip`, our chat bot priv
 
 ### Troubleshooting Clips
 
-**I don't see the Clip button.** The button only shows while you're live and clipping is turned on for your account. If clipping was just turned on for you, it starts with your next stream.
+**I don't see the Clip button.** The button only shows while you're live, and only once you've unlocked clipping. See the note at the top of [Clips](#clips). If you just unlocked it, it starts with your next stream.
 
 **The preview says "Preview isn't available."** You can still save your clip. It's cut from the recording when you save it. If the preview never loads, close the editor and open it again.
 
-**"Clips aren't available on this stream right now."** Your stream isn't being recorded at the moment, for example because it has just ended. Clips can only be made while you're live.
+**"Clips aren't available on this stream right now."** Your stream isn't being recorded at the moment, for example because it has just ended. The Clip button only works while you're live, but you can still clip the stream from [Clip Studio](#clip-studio) for 24 hours.
 
-**My clip says Rejected.** If the message says "We couldn't export this clip. Please try again.", something went wrong while cutting it from the recording. Save it again while it's still within the last 30 minutes. If it keeps happening, let us know in the #support channel in our Discord.
+**My clip says Rejected.** If the message says "We couldn't export this clip. Please try again.", something went wrong while cutting it from the recording. Save it again from [Clip Studio](#clip-studio) within 24 hours of the stream. If it keeps happening, let us know in the #support channel in our Discord.
+
+<small>Screenshots in this section show *Sprite Fright* by Blender Studio ([studio.blender.org](https://studio.blender.org)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).</small>
+
+## Clip Studio
+
+Clip Studio lets you clip any part of your streams from the last 24 hours, while you're live or after you've ended. It also picks out your best moments, like big tips and goals, so you don't have to scroll through hours of video to find them.
+
+To open it, click **Clip Studio** in the menu on the left, under Media. On your phone, you'll find it in the **More** menu.
+
+> Clip Studio comes with clipping. Once you've [unlocked clipping](#clips), Clip Studio is in your menu. Only you can use Clip Studio for your streams. Your moderators can still clip while you're live with the Clip button and `!clip`.
+
+{% include lazy_image.html src="/assets/png/clip-studio-nav.png" srcset="/assets/webp/clip-studio-nav.webp" caption="Clip Studio in the menu" alt="The left menu with Clip Studio under Media and a NEW badge" loading="lazy" %}
+
+{% include lazy_image.html src="/assets/png/clip-studio-page.png" srcset="/assets/webp/clip-studio-page.webp" caption="Clip Studio" alt="Clip Studio with your streams on the left, the selected moment and preview in the middle, and best moments on the right" loading="lazy" %}
+
+### Your streams
+
+**Sessions** on the left lists your streams from the last 24 hours. If you're live right now, that stream is marked **LIVE**. Click a stream to open it.
+
+Recordings are only kept for 24 hours. The oldest part of a stream goes first, so the start of your stream disappears before the end does. The note under the list, like "Starts rolling off in 10h", tells you how long you have before that happens. Once part of a stream has rolled off, it can't be clipped.
+
+{% include lazy_image.html src="/assets/png/clip-studio-sessions.png" srcset="/assets/webp/clip-studio-sessions.webp" caption="Your streams from the last 24 hours" alt="The Sessions list with a live stream and an earlier stream, and the time left before it starts rolling off" loading="lazy" %}
+
+### Finding a moment
+
+The chart under the preview shows your whole stream. The taller the bar, the busier your chat was at that point. Icons along the bottom mark what happened, like tips, goals and new subs.
+
+- Click an icon to jump to that moment.
+- Click anywhere else on the chart to start a 30 second clip from that spot.
+- Use the **Show** buttons under the chart to see one kind of moment at a time. They also tell you what each icon means.
+
+If you had a PvP session, it's shaded on the chart so you can see where it was.
+
+{% include lazy_image.html src="/assets/png/clip-studio-chart.png" srcset="/assets/webp/clip-studio-chart.webp" caption="Your stream at a glance" alt="The chat chart for a whole stream with moment icons along the bottom and the Show filter buttons" loading="lazy" %}
+
+### Best moments
+
+**Best moments** on the right lists the highlights of your stream, best first, each with a picture from that point in the recording. The top 5 show to start with. Click **See all** for the rest. Click a moment to load it into the preview, ready to save.
+
+Moments are ranked by what happened in them. Goals, big tips and gifted subs count for the most, along with clips you or your moderators made while you were live.
+
+| Moment | What happened |
+| --- | --- |
+| Clipped live | You or a moderator clipped it while you were live |
+| Tip milestone | A tip goal milestone was reached, or the goal was met |
+| Sub goal | A sub goal milestone was reached, or the goal was met |
+| Big tip | One of the biggest tips of your stream, or a wheel spin |
+| Gifted subs | Someone gifted subs |
+| Subs | New subscribers or resubs |
+| Drop-in | Another streamer sent their viewers to you |
+| PvP | A PvP session started |
+| Tips | Smaller tips, including tip menu items |
+| Chat spike | Chat got busy |
+
+{% include lazy_image.html src="/assets/png/clip-studio-best-moments.png" srcset="/assets/webp/clip-studio-best-moments.webp" caption="Your best moments" alt="The Best moments list with a numbered picture, title and time for each moment" loading="lazy" %}
+
+### Adjusting a clip
+
+Each moment comes with a start and end picked for you. To change them, click **Adjust**. A strip opens covering a few minutes around the clip, with your chat behind it.
+
+- Drag either end to change where the clip starts or stops.
+- Drag the middle to move the whole clip.
+
+Clips can be from 10 seconds to 5 minutes long. Click **Done** when it looks right.
+
+{% include lazy_image.html src="/assets/png/clip-studio-adjust.png" srcset="/assets/webp/clip-studio-adjust.webp" caption="Adjusting where your clip starts and ends" alt="The trim strip under the preview, with chat bars behind it and the clip selected in the middle" loading="lazy" %}
+
+### Saving from Clip Studio
+
+Click **Save clip**. We write a title for you from what happened, like "Tip goal met: Oil show". Change it if you like, up to 80 characters.
+
+**Allow JSTV Marketing** works the same as it does for [Clips](#title-and-saving). It's checked for you, unless the clip includes part of a PvP session. A PvP is a paid private show, so for those clips it starts unchecked. Only check it if you're happy for that part to be shared.
+
+Click **Save to library**. Your clip goes to your [Media Library](https://joystick.tv/media) and is processed and reviewed like any other clip. See [After you save](#after-you-save).
+
+{% include lazy_image.html src="/assets/png/clip-studio-save.png" srcset="/assets/webp/clip-studio-save.webp" caption="Saving a clip from Clip Studio" alt="The Save this clip dialog with a suggested title and the Allow JSTV Marketing checkbox" loading="lazy" %}
+
+### Troubleshooting Clip Studio
+
+**"Clip Studio isn't on for you yet"** You haven't unlocked clipping yet. See the note at the top of [Clips](#clips).
+
+**"Nothing to clip yet"** You haven't streamed in the last 24 hours, or your stream hasn't been recorded. Go live, and your stream shows up here.
+
+**"We couldn't record this stream"** Something went wrong with the recording, so there's nothing to clip from that stream. Your next stream should record as usual.
+
+**"Nothing stood out in this stream."** Clip Studio didn't find any moments to suggest. You can still click anywhere on the chart to clip any part of the stream.
+
+**"Moments and PvP sessions didn't load"** Click **Try again**. You can still clip in the meantime, but Allow JSTV Marketing starts unchecked, because we can't tell if the clip includes a PvP session.
+
+**"The recording only has ... here."** You've picked a spot too close to the start or end of the recording for a 10 second clip. Pick a spot a little further in.
+
+**"That range spans a change of recorder. Clip each side of it separately."** Your stream moved to a different recorder partway through. Save the part before and the part after as two clips.
 
 <small>Screenshots in this section show *Sprite Fright* by Blender Studio ([studio.blender.org](https://studio.blender.org)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).</small>
 

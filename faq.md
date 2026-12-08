@@ -80,7 +80,7 @@ View counts are the number video players that are playing your live stream. This
 
 ## How do I get featured as a streamer?
 
-As a site focused around video games, you can look at being featured as an achievement. In order to get to this level, you must play the game! Be active on the site, stream often, utilize all of the features the site has to offer, and build your following. The more you do, the higher your score. Streamer scores are reset and recalculated every Friday.
+As a site focused around video games, you can look at being featured as an achievement. In order to get to this level, you must play the game! Be active on the site, stream often, utilize all of the features the site has to offer, and build your following. The more you do, the higher your score. Streamer scores are reset and recalculated every Friday. Being featured is also a step toward unlocking [clipping](/streamer_support#clips).
 
 ## Does Joystick have any "new" tag for new streamers?
 
@@ -96,4 +96,8 @@ Only if you're one of their moderators. Clips can be saved by the streamer and t
 
 ## Why don't I see the Clip button on my stream?
 
-Clipping is being rolled out to selected streamers, and the Clip button only shows while you're live. If clipping was just turned on for you, it starts with your next stream. See [Clips](/streamer_support#clips) for more.
+Clipping is an achievement you unlock, and the Clip button only shows while you're live. Like being featured, you get there by playing the game: stream often, build your following, link your socials, and share videos with your fans. We check every week. If you just unlocked it, it starts with your next stream, and you'll also see Clip Studio in your menu. See [Clips](/streamer_support#clips) for more.
+
+## Can I clip my stream after it ends?
+
+Yes, for 24 hours. Open [Clip Studio](/streamer_support#clip-studio) from the menu on the left to clip any part of your streams from the last 24 hours. After that, the recording is gone.
