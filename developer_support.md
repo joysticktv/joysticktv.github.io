@@ -78,6 +78,7 @@ A bot requests **scopes** — the specific things it wants to do. The streamer s
 | `stream:manage`      | Update the streamer's stream settings                            |    ⚠️     |
 | `tip_menus:manage`   | View, create, update, and delete the streamer's tip menus        |           |
 | `tip_goals:manage`   | View, create, update, and delete the streamer's tip goals        |           |
+| `tip_wheels:manage`  | View, create, update, and delete the streamer's casino wheels    |           |
 
 You request scopes as a space‑separated string in the `scope` parameter (e.g. `chat:read chat:write stream:read`). A token can only ever be **narrower** than what the streamer granted at install — requesting a scope the streamer didn't grant is rejected. If you omit `scope`, the token carries everything the streamer granted.
 
@@ -592,6 +593,34 @@ This is a sample body for creating and updating tip goals.
       "amount": 5000,
       "active": true
     }
+  ]
+}
+```
+
+### Casino tip wheels
+
+| Method & path            | Scope               | Notes                                                                      |
+| ------------------------ | ------------------- | -------------------------------------------------------------------------- |
+| `GET /tip-wheels`        | `tip_wheels:manage` | Returns paginated list. Use `page` and `per_page` query params             |
+| `GET /tip-wheels/:id`    | `tip_wheels:manage` | Returns a single casino wheel                                              |
+| `POST /tip-wheels`       | `tip_wheels:manage` | Body `{ "title": "...", "active": true, "options": ["one", "two", ".."] }` |
+| `PUT /tip-wheels/:id`    | `tip_wheels:manage` | Same body as creating a casino goal. `id` is the tip wheel id              |
+| `DELETE /tip-wheels/:id` | `tip_wheels:manage` | Delete a casino tip wheel.                                                 |
+
+This is a sample body for creating and updating casino tip wheels.
+
+```json
+{
+  "title": "Danger Wheel",
+  "active": true,
+  "token_count": 45,
+  "sub_token_count": 10,
+  "cooldown": 5,
+  "options": [
+    "Do a back flip",
+    "Do a hand stand",
+    "Stand on one leg",
+    "Choose any"
   ]
 }
 ```
