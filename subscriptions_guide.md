@@ -11,7 +11,7 @@ subsections:
 
 # Subscriptions
 
-A subscription gives you access to one streamer's channel benefits. Each streamer sets their prices and can offer up to three tiers.
+A subscription gives you access to one streamer's channel benefits. Each streamer sets their prices and can offer multiple tiers.
 
 - [For subscribers](#for-subscribers) · Choose or change a tier, use a gift, or check your renewal price.
 - [For streamers](#for-streamers) · Set up tiers and perks, change prices, or run a sale.
