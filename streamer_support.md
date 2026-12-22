@@ -341,7 +341,7 @@ Did something great just happen on stream? Clips let you save that moment while 
 
 Missed it, or want something from earlier in the stream? Use [Clip Studio](#clip-studio) to clip anything from your streams in the last 24 hours, even after you've ended the stream.
 
-> Clipping is an achievement you unlock, like being [featured](/faq#how-do-i-get-featured-as-a-streamer). Play the game: stream often, build your following, link your socials, and share videos with your fans. We check every week. Once you've unlocked clipping, you'll see a Clip button while you're live, and Clip Studio in your menu.
+> Every approved streamer can clip. As soon as your [streamer application](https://joystick.tv/stream-approvals/new) is approved, you'll see a Clip button while you're live, and Clip Studio in your menu.
 
 ### Making a clip
 
@@ -405,6 +405,11 @@ Every clip carries a small watermark with your Joystick link, so anyone who sees
 
 Your watermark is added when a clip is processed, so a new style applies to clips you save after the change.
 
+<figure>
+  <video controls preload="metadata" playsinline style="width: 100%; height: auto;" poster="https://joysticktv-support.s3.us-west-1.amazonaws.com/videos/streamer-support/clip-studio/clip-studio-walkthrough-poster.jpg" src="https://joysticktv-support.s3.us-west-1.amazonaws.com/videos/streamer-support/clip-studio/clip-studio-walkthrough.mp4#t=300"></video>
+  <figcaption>Choosing a clip watermark, presented by Atlas Grey</figcaption>
+</figure>
+
 {% include lazy_image.html src="/assets/png/clips-watermark-settings.png" srcset="/assets/webp/clips-watermark-settings.webp" caption="Choosing your clip watermark" alt="The Clip Watermark settings with six styles and a preview" loading="lazy" %}
 
 ### Moderators can clip too
@@ -419,7 +424,7 @@ Viewers can't clip your stream. If someone else types `!clip`, our chat bot priv
 
 ### Troubleshooting Clips
 
-**I don't see the Clip button.** The button only shows while you're live, and only once you've unlocked clipping. See the note at the top of [Clips](#clips). If you just unlocked it, it starts with your next stream.
+**I don't see the Clip button.** The button only shows while you're live, and only once you're an approved streamer. See the note at the top of [Clips](#clips). If you were just approved, it starts with your next stream.
 
 **The preview says "Preview isn't available."** You can still save your clip. It's cut from the recording when you save it. If the preview never loads, close the editor and open it again.
 
@@ -435,7 +440,12 @@ Clip Studio lets you clip any part of your streams from the last 24 hours, while
 
 To open it, click **Clip Studio** in the menu on the left, under Media. On your phone, you'll find it in the **More** menu.
 
-> Clip Studio comes with clipping. Once you've [unlocked clipping](#clips), Clip Studio is in your menu. Only you can use Clip Studio for your streams. Your moderators can still clip while you're live with the Clip button and `!clip`.
+> Clip Studio comes with clipping. Every approved streamer has it in their menu. See [Clips](#clips). Only you can use Clip Studio for your streams. Your moderators can still clip while you're live with the Clip button and `!clip`.
+
+<figure>
+  <video controls preload="metadata" playsinline style="width: 100%; height: auto;" poster="https://joysticktv-support.s3.us-west-1.amazonaws.com/videos/streamer-support/clip-studio/clip-studio-walkthrough-poster.jpg" src="https://joysticktv-support.s3.us-west-1.amazonaws.com/videos/streamer-support/clip-studio/clip-studio-walkthrough.mp4#t=60"></video>
+  <figcaption>How to use Clip Studio, presented by Atlas Grey</figcaption>
+</figure>
 
 {% include lazy_image.html src="/assets/png/clip-studio-nav.png" srcset="/assets/webp/clip-studio-nav.webp" caption="Clip Studio in the menu" alt="The left menu with Clip Studio under Media and a NEW badge" loading="lazy" %}
 
@@ -505,7 +515,7 @@ Click **Save to library**. Your clip goes to your [Media Library](https://joysti
 
 ### Troubleshooting Clip Studio
 
-**"Clip Studio isn't on for you yet"** You haven't unlocked clipping yet. See the note at the top of [Clips](#clips).
+**"Clip Studio isn't on for you yet"** Your streamer application hasn't been approved yet. See the note at the top of [Clips](#clips).
 
 **"Nothing to clip yet"** You haven't streamed in the last 24 hours, or your stream hasn't been recorded. Go live, and your stream shows up here.
 

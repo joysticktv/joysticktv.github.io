@@ -5,6 +5,13 @@ keywords:
 title: CHANGELOG
 ---
 
+# 2026-12-22
+
+## Clips and Clip Studio
+
+* UPDATE: Clipping and Clip Studio are now available to every approved streamer. See [Clips](/streamer_support#clips).
+* NEW: Video walkthrough of Clip Studio and clip watermarks by Atlas Grey. See [Clip Studio](/streamer_support#clip-studio).
+
 # 2026-12-03
 
 ## Clip Studio
