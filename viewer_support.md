@@ -103,26 +103,12 @@ You can add a tip through Direct Messages by clicking the Add a Tip button.
 
 ## Subscriptions
 
-Subscriptions, like tipping, are another way to help the streamers. Each streamer
-has the ability to set their own subscription price, but these will range between
-$3.99/mo to a max of $99/mo. All subscriptions are considered recurring by default,
-and must be cancelled before the next billing cycle to avoid being charged again.
+Subscriptions, like tipping, are another way to support the streamers.
+These are 30-day renewable access to extra content and features for each
+streamer.
 
-### Subscription features
-
-When you subscribe to a streamer, you’ll get access to several different features and options
-
-- Use the streamers emotes on any channel
-- Send Direct Messages to the streamer
-- Change your username color in their channel to a custom color
-- Set a custom nickname for that channel
-- A special chat badge to denote you’re a subscriber
-- Access to all their uploaded VODs
-- Access to all their locked post content from your feed
-- Ability to use special chat commands like `!giphy`, and more…
-- Watch their stream when it goes in to subscriber-only mode
-- Tip from sub-only tip menus
-- Access to new subscriber-only features as we add them!
+Read our [Subscriptions Guide](/subscriptions) to learn more about how
+they work.
 
 ### Gifting subscriptions
 
@@ -132,6 +118,14 @@ random people.
 
 Unlike normal subscriptions, gifted subscriptions do not auto renew. When
 you gift subscriptions, these will be a one-time purchase.
+
+### Cancel subscriptions
+
+1. Open [My Subscriptions](https://joystick.tv/subscriptions) and find the streamer's card.
+2. Turn off **Auto Renew** before your next renewal. If the card has a **Cancel Subscription** button, you can use that too.
+3. Check the card for your expiration date. On a tiered subscription, **Auto Renew** shows **Paused** and **Next Renewal** shows **Expires** followed by the date.
+
+You keep your tier benefits for the rest of your coverage. When that time runs out, access ends and you won't be charged for another term on that channel. If you change your mind before the expiration date, turn **Auto Renew** back on.
 
 ## Verified Users
 
